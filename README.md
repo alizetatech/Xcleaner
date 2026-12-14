@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/banner.svg" alt="Xclener Cover" width="100%" />
+</p>
+
 # Xclener
 
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20(x64)-0EA5E9?style=flat-square)

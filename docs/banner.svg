@@ -1,0 +1,58 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0B1324" />
+    </linearGradient>
+    <linearGradient id="logoGrad" x1="0" y1="0" x2="96" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+    <radialGradient id="glowBlue" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 160) rotate(90) scale(220 340)">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowGreen" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 160) rotate(90) scale(200 300)">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="18" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="18" fill="url(#glowBlue)" />
+  <rect width="1200" height="320" rx="18" fill="url(#glowGreen)" />
+  <rect x="1" y="1" width="1198" height="318" rx="17" stroke="#1F2937" stroke-width="2" />
+
+  <!-- Brand Icon -->
+  <g transform="translate(88, 112)">
+    <rect width="96" height="96" rx="24" fill="url(#logoGrad)" />
+    <path d="M 30 30 L 66 66 M 66 30 L 30 66" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" />
+  </g>
+
+  <!-- Title & Tagline -->
+  <text x="214" y="152" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="60" font-weight="700" letter-spacing="-1">
+    Xclener
+  </text>
+  <text x="216" y="192" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="22" font-weight="400">
+    Suite nativa de limpieza, optimización y diagnóstico para Windows
+  </text>
+
+  <!-- Feature Pills -->
+  <g transform="translate(216, 218)">
+    <rect width="136" height="32" rx="8" fill="#111827" stroke="#263244" />
+    <text x="68" y="21" text-anchor="middle" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">.NET 10 WPF</text>
+
+    <rect x="148" width="150" height="32" rx="8" fill="#111827" stroke="#263244" />
+    <text x="223" y="21" text-anchor="middle" fill="#10B981" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Monitor CPU/RAM</text>
+
+    <rect x="310" width="176" height="32" rx="8" fill="#111827" stroke="#263244" />
+    <text x="398" y="21" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Desinstalador Intel.</text>
+
+    <rect x="498" width="132" height="32" rx="8" fill="#111827" stroke="#263244" />
+    <text x="564" y="21" text-anchor="middle" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Agentes IA</text>
+
+    <rect x="642" width="122" height="32" rx="8" fill="#111827" stroke="#263244" />
+    <text x="703" y="21" text-anchor="middle" fill="#10B981" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">MIT License</text>
+  </g>
+</svg>
